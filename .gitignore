@@ -1,0 +1,7 @@
+uploads/photos/*
+!uploads/photos/.gitkeep
+
+config/local.php
+.env
+.DS_Store
+Thumbs.db
